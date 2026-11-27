@@ -86,9 +86,9 @@ paths:
               description: Create Individual Benefits summary test data request
             examples:
               happy-path-1:
-                $ref: '#/components/examples/requestHappyPath1'
+                $ref: "#/components/examples/requestHappyPath1"
               happy-path-2:
-                $ref: '#/components/examples/requestHappyPath2'
+                $ref: "#/components/examples/requestHappyPath2"
         required: true
       responses:
         "201":
@@ -278,11 +278,11 @@ paths:
               description: Create Child Benefit entitlement test data request
             examples:
               happy-path-1:
-                $ref: '#/components/examples/requestHappyPath1'
+                $ref: "#/components/examples/requestHappyPath1"
               happy-path-2:
-                $ref: '#/components/examples/requestHappyPath404'
+                $ref: "#/components/examples/requestHappyPath404"
               unhappy-path-500:
-                $ref: '#/components/examples/requestUnhappyPath500'
+                $ref: "#/components/examples/requestUnhappyPath500"
         required: true
       responses:
         "201":
@@ -409,9 +409,9 @@ paths:
               description: Create Individual Employment summary test data request
             examples:
               happy-path-1:
-                $ref: '#/components/examples/requestHappyPath1'
+                $ref: "#/components/examples/requestHappyPath1"
               happy-path-2:
-                $ref: '#/components/examples/requestHappyPath2'
+                $ref: "#/components/examples/requestHappyPath2"
         required: true
       responses:
         "201":
@@ -550,9 +550,9 @@ paths:
               description: Create Individual Income summary test data request
             examples:
               happy-path-1:
-                $ref: '#/components/examples/requestHappyPath1'
+                $ref: "#/components/examples/requestHappyPath1"
               happy-path-2:
-                $ref: '#/components/examples/requestHappyPath2'
+                $ref: "#/components/examples/requestHappyPath2"
         required: true
       responses:
         "201":
@@ -718,9 +718,9 @@ paths:
               description: Create Individual Tax summary test data request
             examples:
               happy-path-1:
-                $ref: '#/components/examples/requestHappyPath1'
+                $ref: "#/components/examples/requestHappyPath1"
               happy-path-2:
-                $ref: '#/components/examples/requestHappyPath2'
+                $ref: "#/components/examples/requestHappyPath2"
         required: true
       responses:
         "201":
@@ -898,11 +898,11 @@ paths:
               description: Create Winter Fuel Payment test data request
             examples:
               happy-path-1:
-                $ref: '#/components/examples/requestHappyPath1'
+                $ref: "#/components/examples/requestHappyPath1"
               happy-path-2:
-                $ref: '#/components/examples/requestHappyPath404'
+                $ref: "#/components/examples/requestHappyPath404"
               unhappy-path-500:
-                $ref: '#/components/examples/requestUnhappyPath500'
+                $ref: "#/components/examples/requestUnhappyPath500"
         required: true
       responses:
         "201":
